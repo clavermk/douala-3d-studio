@@ -1,0 +1,26 @@
+{
+  "id": "moto",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/vehicles/moto/moto.glb",
+  "preview": "assets/vehicles/moto/preview.png",
+  "source": "assets/vehicles/moto/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    0.62,
+    4.39,
+    2.63
+  ],
+  "rig_type": "vehicule : carrosserie + pivots de roues separes (avant orientables)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-0.31, -2.17, -0.0] max=[0.31, 2.22, 2.62] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": []
+}
