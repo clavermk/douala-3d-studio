@@ -1,0 +1,251 @@
+{
+  "id": "miracle_mat01",
+  "category": "characters",
+  "version": "1.1.0",
+  "status": "draft",
+  "ticket": "MAT-01 (variante tissu de Miracle, demandee par Astra — issue #1)",
+  "target_branch": "muse/mat-01",
+  "path": "variants/mat-01/miracle/miracle_mat01.glb",
+  "preview": "variants/mat-01/miracle/preview.png",
+  "source": "variants/mat-01/miracle/build_mat01.py (+ source_mat01.blend)",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds a Y=0 en glTF, verifie sur bbox)",
+  "dimensions": [
+    1.973,
+    3.81,
+    1.125
+  ],
+  "dimensions_order": "glTF XYZ (X = largeur, Y = hauteur, Z = profondeur), mesurees en parsant le GLB",
+  "dimensions_blender_bbox": [
+    1.97,
+    1.13,
+    3.81
+  ],
+  "rig_type": "articulations rigides (hierarchie de pivots nommes)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio ; textures tissu 100 % procedurales (numpy), aucune ressource externe",
+  "base": {
+    "asset": "assets/characters/miracle/miracle.glb",
+    "revision_personnages": "a3052a8",
+    "branch": "assets/characters",
+    "glb_size_bytes": 797684
+  },
+  "weight_delta": {
+    "base_bytes": 797684,
+    "variant_bytes": 1396248,
+    "delta_bytes": 598564,
+    "delta_percent": 75.0,
+    "cause": "9 textures PNG 512x512 embarquees (3 materiaux tissu x couleur/rugosite/normale)"
+  },
+  "material_mapping": {
+    "Miracle_salopette": {
+      "casting_hex_srgb": "#7046ad",
+      "meshes": [
+        "Miracle_bavette",
+        "Miracle_bretelle_-1",
+        "Miracle_bretelle_1"
+      ],
+      "roughness_mean": 0.7,
+      "exported_mean_rgb_measured": [
+        111.4,
+        69.7,
+        172.1
+      ],
+      "textures": [
+        {
+          "image": "Miracle_salopette_tissu_couleur",
+          "role": "baseColor",
+          "colorspace": "sRGB",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_salopette_tissu_rugosite",
+          "role": "roughness (canal G de metallicRoughness a l'export)",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_salopette_tissu_normale",
+          "role": "normal",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        }
+      ]
+    },
+    "Miracle_bas": {
+      "casting_hex_srgb": "#61349a",
+      "meshes": [
+        "Miracle_bassin",
+        "Miracle_cuisse_L",
+        "Miracle_cuisse_R",
+        "Miracle_mollet_L",
+        "Miracle_mollet_R"
+      ],
+      "roughness_mean": 0.75,
+      "exported_mean_rgb_measured": [
+        96.5,
+        51.7,
+        153.2
+      ],
+      "textures": [
+        {
+          "image": "Miracle_bas_tissu_couleur",
+          "role": "baseColor",
+          "colorspace": "sRGB",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_bas_tissu_rugosite",
+          "role": "roughness (canal G de metallicRoughness a l'export)",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_bas_tissu_normale",
+          "role": "normal",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        }
+      ]
+    },
+    "Miracle_poche": {
+      "casting_hex_srgb": "#8159b8",
+      "meshes": [
+        "Miracle_poche"
+      ],
+      "roughness_mean": 0.7,
+      "exported_mean_rgb_measured": [
+        128.4,
+        88.6,
+        183.1
+      ],
+      "textures": [
+        {
+          "image": "Miracle_poche_tissu_couleur",
+          "role": "baseColor",
+          "colorspace": "sRGB",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_poche_tissu_rugosite",
+          "role": "roughness (canal G de metallicRoughness a l'export)",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        },
+        {
+          "image": "Miracle_poche_tissu_normale",
+          "role": "normal",
+          "colorspace": "Non-Color (lineaire)",
+          "size": [
+            512,
+            512
+          ],
+          "embedded_in_glb": true
+        }
+      ]
+    },
+    "Miracle_boutons_or": {
+      "casting_hex_srgb": "#eec45d",
+      "meshes": [
+        "Miracle_bouton_-1",
+        "Miracle_bouton_1"
+      ],
+      "textures": [],
+      "note": "inchange (metal, pas de tissu)"
+    }
+  },
+  "face_meshes": [
+    "Miracle_tete",
+    "Miracle_oeil_L",
+    "Miracle_oeil_R",
+    "Miracle_pupille_L",
+    "Miracle_pupille_R",
+    "Miracle_sourcil_L",
+    "Miracle_sourcil_R",
+    "Miracle_bouche",
+    "Miracle_oreille_L",
+    "Miracle_oreille_R"
+  ],
+  "head_attached_meshes": [
+    "Miracle_anneau_chignon_L",
+    "Miracle_anneau_chignon_R",
+    "Miracle_bouche",
+    "Miracle_boucle_oreille_L",
+    "Miracle_boucle_oreille_R",
+    "Miracle_cheveux_cote_L",
+    "Miracle_cheveux_cote_R",
+    "Miracle_cheveux_dos",
+    "Miracle_cheveux_top",
+    "Miracle_chignon_L",
+    "Miracle_chignon_R",
+    "Miracle_chignon_reflet_L",
+    "Miracle_chignon_reflet_R",
+    "Miracle_oeil_L",
+    "Miracle_oeil_R",
+    "Miracle_oreille_L",
+    "Miracle_oreille_R",
+    "Miracle_pupille_L",
+    "Miracle_pupille_R",
+    "Miracle_sourcil_L",
+    "Miracle_sourcil_R",
+    "Miracle_tete",
+    "Miracle_tresse_0",
+    "Miracle_tresse_1",
+    "Miracle_tresse_2",
+    "Miracle_tresse_3",
+    "Miracle_tresse_4",
+    "Miracle_tresse_5",
+    "Miracle_tresse_cote_L",
+    "Miracle_tresse_cote_R"
+  ],
+  "verifications": [
+    "GLB v2 parse (chunk JSON + binaire) : 67 noeuds, noms et ordre IDENTIQUES a l'original ; pivots Pelvis, Spine, Neck, Head, ShoulderL/R, ElbowL/R, WristL/R, HipL/R, KneeL/R, AnkleL/R tous presents",
+    "dimensions glTF XYZ identiques a l'original : [1.973, 3.81, 1.125] ; bbox min [-0.986, 0.0, -0.55] max [0.986, 3.81, 0.575] (contact sol Y=0)",
+    "9 images PNG embarquees dans le GLB (bufferViews) ; les 3 materiaux tissu ont baseColorTexture + metallicRoughnessTexture + normalTexture ; tous les autres materiaux inchanges (baseColorFactor identiques a l'original)",
+    "couleurs moyennes mesurees sur les textures exportees = couleurs du casting (salopette #7046ad -> RGB 111.4/69.7/172.1 ; bas #61349a -> 96.5/51.7/153.2 ; poche #8159b8 -> 128.4/88.6/183.1)",
+    "UVMap presente sur les 9 maillages de la salopette (bassin, cuisses, mollets, bavette, poche, bretelles) ; geometrie non retouchee apres generation des UV (UV stables, identiques a la construction d'origine)",
+    "textures couleur en sRGB ; rugosite et normale en Non-Color (donnees lineaires), verifie dans le .blend et a l'export",
+    "vues face / 3-4 / profil / dos rendues (EEVEE, pour montrer la matiere) et composees dans preview.png",
+    "aucun dessin du visage dans Blender : maillages du visage inchanges, listes dans face_meshes"
+  ],
+  "known_limits": [
+    "les coutures suivent les bords de chaque face UV des boites (decoupage cube d'origine) : un liseré cousu apparait sur toutes les aretes des pieces de salopette, y compris dessus/dessous — lecture \"coutures de vetement\" coherente a cette echelle",
+    "trame volontairement douce et basse frequence (cellules 8-16 px sur 512) pour eviter tout scintillement a 540p : l'effet tissu est subtil, surtout visible en lumiere rasante grace a la normale (force 0.35)",
+    "previews rendues en EEVEE (et non workbench comme CHAR-01) pour rendre la matiere visible",
+    "cheveux longs rigides attaches au pivot Head (limite heritee de CHAR-01, inchangee)"
+  ],
+  "casting_source": "episode/src/cast-douala.ts (Miracle : adult, skin #a96640, chignons #d3277f reflets #ec4d9d, frange #ec429b/#d82a83, salopette #7046ad poche #8159b8 boutons #eec45d, top #ef58a6, chaussures #ffe8eb) — casting strictement preserve"
+}
