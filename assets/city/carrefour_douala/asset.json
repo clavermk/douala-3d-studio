@@ -1,0 +1,29 @@
+{
+  "id": "carrefour_douala",
+  "category": "city",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/city/carrefour_douala/carrefour_douala.glb",
+  "preview": "assets/city/carrefour_douala/preview.png",
+  "source": "assets/city/carrefour_douala/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    64.0,
+    64.0,
+    8.0
+  ],
+  "rig_type": "statique modulaire (pivot sol centre)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-32.0, -32.0, -0.12] max=[32.0, 32.0, 7.88] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "base modulaire : routes, rond-point, trottoirs, marquages, lampadaires, palmiers",
+    "le ciel nuageux est un world Blender (non exporte en GLB)"
+  ]
+}
