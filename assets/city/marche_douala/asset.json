@@ -1,0 +1,28 @@
+{
+  "id": "marche_douala",
+  "category": "city",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/city/marche_douala/marche_douala.glb",
+  "preview": "assets/city/marche_douala/preview.png",
+  "source": "assets/city/marche_douala/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    26.86,
+    18.0,
+    7.97
+  ],
+  "rig_type": "statique (pivot sol centre)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-13.0, -9.0, -0.09] max=[13.86, 9.0, 7.88] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "marche = groupement de 3 etals simplifies + palmiers"
+  ]
+}
