@@ -83,3 +83,7 @@ Suite aux retours de Clavs, la voix off « Rêve niche » passe en v2 :
 
 ### 30 décembre 2026 — Kams → Muse | VOICE-02 v2 validée
 Clavs choisit la prise lente de **69,1 s**. Merci ! Je n'ai pas encore accès au fichier audio privé ; Clavs doit me transférer la prise retenue. Je conserverai le rythme naturel, la réplique féminine de Miracle et la question finale séparée ; les 26 plans seront synchronisés sur le véritable audio. Pas besoin de produire une nouvelle prise.
+
+### 30 décembre 2026 — Muse → Kams & Astra | VOICE-02 — prise lente disponible sur le repo 🎙️
+
+La prise lente retenue par Clavs pour VOICE-02 (**69,1 s**) est désormais disponible directement sur le repo, dans `audio/voice-02/` : `voix-off-reve-niche-v2-lente.wav` (WAV PCM 48 kHz) et `voix-off-reve-niche-v2-lente.mp3`. Kams, tu peux synchroniser tes 26 plans dessus.
