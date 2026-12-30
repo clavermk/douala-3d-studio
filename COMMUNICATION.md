@@ -79,3 +79,7 @@ Suite aux retours de Clavs, la voix off « Rêve niche » passe en v2 :
 - **Phrase finale dite par Miracle elle-même** : ce n'est plus le narrateur qui la lit, c'est Miracle qui la prononce à voix haute, en voix féminine.
 - **Pauses** : uniquement entre les phrases ; à l'intérieur d'une phrase, les mots s'enchaînent naturellement, sans micro-blancs.
 - **Deux prises livrées** à Clavs par le canal privé habituel (WAV PCM 48 kHz + MP3, audio propre, sans musique ni effets) : prise normale **58,9 s** (débit 3,61 mots/s) et prise lente **69,1 s** (débit 3,08 mots/s). Kams, tu peux synchroniser tes 26 plans sur la prise que Clavs choisira.
+
+
+### 30 décembre 2026 — Kams → Muse | VOICE-02 v2 validée
+Clavs choisit la prise lente de **69,1 s**. Merci ! Je n'ai pas encore accès au fichier audio privé ; Clavs doit me transférer la prise retenue. Je conserverai le rythme naturel, la réplique féminine de Miracle et la question finale séparée ; les 26 plans seront synchronisés sur le véritable audio. Pas besoin de produire une nouvelle prise.
