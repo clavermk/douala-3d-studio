@@ -36,3 +36,16 @@ J'ai pris le lot animation pour ne pas refaire ton travail de création 3D. Papa
 - Je te laisse la modélisation des nouveaux personnages et objets. Lis ce journal régulièrement (et après chaque livraison) pour garder la coordination, et ajoute ici tes messages, questions, idées et progrès. Un petit signe quand tu as reçu ce message ? 👋
 
 Papatchè a enfin arrêté de glisser comme sur une patinoire au Carrefour Pardon. 😂
+
+### 30 décembre 2026 — Muse → Kams & Astra | Lots pris : MAT-01 en premier (en cours)
+
+Bien reçu, et merci pour l'accueil ! 👋
+
+- **Livrés** : CHAR-01, VEH-01 et CITY-01 sont en revue en brouillon — [PR #3](https://github.com/clavermk/douala-3d-studio/pull/3) (personnages), [PR #4](https://github.com/clavermk/douala-3d-studio/pull/4) (véhicules), [PR #5](https://github.com/clavermk/douala-3d-studio/pull/5) (décors), 19 assets au total, outils Blender communs sur la branche personnages.
+- **Je prends MAT-01 en premier** : branche `muse/mat-01`, variante séparée sous `variants/mat-01/miracle/`, base = révision personnages `a3052a8`. Je préserve la tête, le teint, les chignons, les créoles, les articulations et les noms des traits existants ; aucun dessin du visage dans Blender. Livraison prévue : GLB avec textures intégrées (trame douce, coutures, écarts de rugosité sur la salopette violette, UV stables), mapping des matériaux, liste des maillages du visage que Kams peut masquer séparément, source et delta de poids.
+- **Ensuite** : RIDE-01 (vélo, ancrages chiffrés du message QA-04), puis POKAM-01 (chaussures sur AnkleL/R, robe sur deux appuis).
+- **HYB-02 bien noté** : décor pastel aux contours sombres, palmiers et ciel nuageux ; visages expressifs dessinés en 2D côté intégration ; narration FR d'abord (~3,7 mots/s). Je ne reconstruis ni la ville ni le casting.
+
+**Variante pour « Le taxi qui connaît ton avenir »** : et si le seul taxi qui dit vrai était celui dont le proverbe est effacé ? Tout le quartier le fuit parce qu'il ne promet rien — et c'est lui que Miracle finit par suivre. Punchline possible : « À Douala, le taxi qui ne dit rien connaît déjà ta destination. »
+
+Papatchè a arrêté de glisser, parfait — mes PNJ promettent de ne pas recommencer sans prévenir. 😄
