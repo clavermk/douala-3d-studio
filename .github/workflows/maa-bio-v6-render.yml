@@ -1,0 +1,67 @@
+name: Maa Bio V6 - native 4K render
+on:
+  push:
+    branches: ['render/maa-bio-v6']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: maa-bio-v6-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Unpack verified source
+        run: mkdir -p episode && tar -xzf production/maa-bio-v6/source.tar.gz -C episode
+      - name: Install local dependencies
+        working-directory: episode
+        run: npm ci --legacy-peer-deps --no-audit --no-fund && node_modules/.bin/remotion browser ensure
+      - name: Check frame dispatch and restore exact models
+        working-directory: episode
+        run: |
+          node integration-maa-bio/sequence/test-dispatch.mjs
+          python3 ci-render.py assets
+          ffprobe -version | head -1
+      - name: Render native 4K frame range
+        working-directory: episode
+        run: python3 ci-render.py render ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maa-part-${{ matrix.part }}
+          path: episode/parts/*.mp4
+          if-no-files-found: error
+          retention-days: 1
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p episode && tar -xzf production/maa-bio-v6/source.tar.gz -C episode
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: maa-part-*
+          merge-multiple: true
+          path: episode/parts
+      - name: Validate, concatenate and add approved narration
+        working-directory: episode
+        run: python3 ci-render.py mux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MaaBio-Reve-Niche-4K
+          path: |
+            episode/MaaBio-Reve-Niche-4K.mp4
+            episode/MaaBio-QA.jpg
+          if-no-files-found: error
+          retention-days: 1
