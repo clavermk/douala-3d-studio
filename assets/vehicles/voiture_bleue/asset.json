@@ -1,0 +1,26 @@
+{
+  "id": "voiture_bleue",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/vehicles/voiture_bleue/voiture_bleue.glb",
+  "preview": "assets/vehicles/voiture_bleue/preview.png",
+  "source": "assets/vehicles/voiture_bleue/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    3.8,
+    9.02,
+    2.85
+  ],
+  "rig_type": "vehicule : carrosserie + pivots de roues separes (avant orientables)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-1.9, -4.51, -0.0] max=[1.9, 4.51, 2.85] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": []
+}
