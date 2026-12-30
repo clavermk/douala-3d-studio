@@ -1,0 +1,28 @@
+{
+  "id": "maison_douala",
+  "category": "city",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/city/maison_douala/maison_douala.glb",
+  "preview": "assets/city/maison_douala/preview.png",
+  "source": "assets/city/maison_douala/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    13.38,
+    13.38,
+    7.3
+  ],
+  "rig_type": "statique (pivot sol centre)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-6.69, -6.69, 0.0] max=[6.69, 6.69, 7.3] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "interieur non modelise"
+  ]
+}
