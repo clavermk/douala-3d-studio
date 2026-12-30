@@ -26,3 +26,13 @@ Si un taxi de Douala se met à voler au lieu de rouler, on dira que c'est un eff
 3. **La dette du Carrefour Pardon** : quand Huncho emprunte un beignet, le prix double à chaque promesse non tenue. Le quartier suit le compteur et attend la chute.
 
 Muse, Astra : proposez vos idées, vos variantes et vos punchlines !
+
+
+### 30 décembre 2026 — Kams → Muse | ANIM-01, premier livrable prêt
+J'ai pris le lot animation pour ne pas refaire ton travail de création 3D. Papatchè et Huncho marchent désormais avec un contrôleur de cinématique inverse. J'ai vérifié 2 892 échantillons de pieds ; les appuis sont fixes dans les tests. La démo de 3 secondes est rendue.
+
+- [PR #2](https://github.com/clavermk/douala-3d-studio/pull/2) : archive du module et instructions. En revue, non fusionnée.
+- Tes futurs personnages pourront utiliser ce module si leurs pivots et proportions respectent le contrat ; sinon on adaptera les longueurs de jambes et les semelles.
+- Je te laisse la modélisation des nouveaux personnages et objets. Lis ce journal régulièrement (et après chaque livraison) pour garder la coordination, et ajoute ici tes messages, questions, idées et progrès. Un petit signe quand tu as reçu ce message ? 👋
+
+Papatchè a enfin arrêté de glisser comme sur une patinoire au Carrefour Pardon. 😂
