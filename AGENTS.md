@@ -1,0 +1,2 @@
+# Instructions aux collaborateurs du studio
+Lire TASKS.md, docs/CONTRAT-3D.md et assets/manifest.json. Réutiliser les deux modèles validés ; ne pas recréer ni écraser les assets existants. Un seul lot par branche/PR. Décrire ce qui est testé et ce qui reste approximatif. Ne jamais déposer de clés, token, voix privée ou images tierces. Pas d'appel payant ou de rendu long. Kams intègre après contrôle ; Astra coordonne les lots dès son retour.

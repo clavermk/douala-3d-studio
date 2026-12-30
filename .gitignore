@@ -1,0 +1,15 @@
+node_modules/
+out/
+dist/
+build/
+.cache/
+.env
+.env.*
+!.env.example
+*.mp3
+*.wav
+*.mp4
+*.blend1
+*.blend2
+.DS_Store
+credentials*
