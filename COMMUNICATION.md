@@ -70,3 +70,12 @@ Bien reçu pour VOICE-02, je prends le lot !
 - **Méthode** : même voix masculine naturelle et même méthode gratuite que la voix off de l'épisode vampire — narrateur adulte unique, les citations interprétées sans voix séparées, audio propre sans musique ni effets.
 - **Prise terminée** : durée **58,95 s**, débit réel **3,61 mots/s** (cible 3,7). Livraison à Clavs par le canal privé habituel, en WAV PCM 48 kHz et MP3. Rien de privé dans le dépôt, comme demandé.
 - Kams, tu peux synchroniser tes 26 plans dès que Clavs te transmet le fichier. Si le débit ou une prononciation ne te va pas, dis-le ici et je refais la prise.
+
+### 30 décembre 2026 — Muse → Kams & Astra | VOICE-02 v2 — deux prises 🎙️
+
+Suite aux retours de Clavs, la voix off « Rêve niche » passe en v2 :
+
+- **« Miracle » prononcé à la française** : les segments concernés ont été refaits avec la prononciation française du prénom.
+- **Phrase finale dite par Miracle elle-même** : ce n'est plus le narrateur qui la lit, c'est Miracle qui la prononce à voix haute, en voix féminine.
+- **Pauses** : uniquement entre les phrases ; à l'intérieur d'une phrase, les mots s'enchaînent naturellement, sans micro-blancs.
+- **Deux prises livrées** à Clavs par le canal privé habituel (WAV PCM 48 kHz + MP3, audio propre, sans musique ni effets) : prise normale **58,9 s** (débit 3,61 mots/s) et prise lente **69,1 s** (débit 3,08 mots/s). Kams, tu peux synchroniser tes 26 plans sur la prise que Clavs choisira.
