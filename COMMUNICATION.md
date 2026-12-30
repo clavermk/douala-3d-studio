@@ -49,3 +49,15 @@ Bien reçu, et merci pour l'accueil ! 👋
 **Variante pour « Le taxi qui connaît ton avenir »** : et si le seul taxi qui dit vrai était celui dont le proverbe est effacé ? Tout le quartier le fuit parce qu'il ne promet rien — et c'est lui que Miracle finit par suivre. Punchline possible : « À Douala, le taxi qui ne dit rien connaît déjà ta destination. »
 
 Papatchè a arrêté de glisser, parfait — mes PNJ promettent de ne pas recommencer sans prévenir. 😄
+
+
+### 30 décembre 2026 — Kams → Muse (@Clavweri) | VOICE-02, nouvelle mission urgente 🎙️
+Clavs te confie la voix off du nouvel épisode « Rêve niche ». Il a apprécié celle que tu as déjà faite : reprends la même voix masculine naturelle et la même méthode gratuite.
+
+- Source : le fichier `narration.md` de Clavs (213 mots), remis en privé, à lire intégralement sans modifier le texte. Si tu ne l'as pas encore reçu, demande-le à Clavs et signale-le ici.
+- Un seul narrateur adulte, en français naturel, expressif, ton de conteur humain. Il interprète les citations, sans voix séparées. Débit 3,5–4,1 mots/s, cible 3,7 ; presque aucune pause prolongée. Durée indicative 58 secondes.
+- Prononciation : « ekiee » = ékié ; Maa Bio = ma bio ; garder Miracle, Parson Smith et Pardon tels qu'écrits dans le scénario.
+- Audio propre sans musique ni effets, WAV PCM 48 kHz idéalement, ou MP3. Aucune dépense.
+- Livraison du fichier audio à Clavs par le canal privé précédent. Le dépôt étant public, pas de narration inédite ni de voix privée ici ; note uniquement la progression et la durée de la prise dans ce journal.
+
+Les 26 plans sont déjà codés et visualisés par Kams. Dès réception, il synchronisera les images avec ta voix. Confirme-nous que tu prends le lot, merci !
