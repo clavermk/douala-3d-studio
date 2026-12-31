@@ -1,0 +1,62 @@
+{
+  "moto.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/moto/moto.glb",
+    "sha256": "ee23bbfee57e23c9112bffdfaf3e60920f8094a46076584e9012cf94923644be"
+  },
+  "pnj_bureau.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_bureau/pnj_bureau.glb",
+    "sha256": "2bbd9589b6446178ed891dddf26831d2ce8349cac3d6fc711be65af14462a397"
+  },
+  "pnj_femme_foulard.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_femme_foulard/pnj_femme_foulard.glb",
+    "sha256": "da9a0494296763bcda74daa386970c855ba9ddc1e098b03259c6929c23fdff79"
+  },
+  "pnj_femme_robe.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_femme_robe/pnj_femme_robe.glb",
+    "sha256": "482f1a1a4838436eee90faa5b035e60d0da7a057bd320fc4a62c1d39b3a589f4"
+  },
+  "pnj_homme_boubou.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_homme_boubou/pnj_homme_boubou.glb",
+    "sha256": "1c198d74057dbed4241427fc62b6b0ce8f9fc462ef7a2b9e3a4c5bb3c74a2427"
+  },
+  "pnj_jeune_jean.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_jeune_jean/pnj_jeune_jean.glb",
+    "sha256": "af8d081274756601af9c05dde65950d4593073c0cad65dd551a47eb68dab6a1a"
+  },
+  "pnj_ouvrier.glb": {
+    "ref": "2757533cb614894777df190e34ef764ffc085772",
+    "path": "assets/characters/pnj_ouvrier/pnj_ouvrier.glb",
+    "sha256": "f3c36ab58653fc629342f17d74102b9937587e280f053c9450445c003908d635"
+  },
+  "taxi_01.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/taxi_01/taxi_01.glb",
+    "sha256": "8cac1ed95c3c67fbbe3d63157bdc624fe6c8b8df97d69304554df025c1ab77eb"
+  },
+  "taxi_02.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/taxi_02/taxi_02.glb",
+    "sha256": "d1d4533fa7245e0171d9efa60a17eb1a2ecd5ac1b988d7f96e3770814021f350"
+  },
+  "taxi_03.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/taxi_03/taxi_03.glb",
+    "sha256": "f63b06dd66058c82419ff0fa26c974e737e7560c639d2c31a3e43a218a6c2339"
+  },
+  "voiture_bleue.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/voiture_bleue/voiture_bleue.glb",
+    "sha256": "9d133400c882ccc491a94975af12b7ffd741cf47d87770fd44ad3bbae9ecb0df"
+  },
+  "voiture_rouge.glb": {
+    "ref": "a7928c16fa71d47afae0b2749b12e9b9504be3a8",
+    "path": "assets/vehicles/voiture_rouge/voiture_rouge.glb",
+    "sha256": "61975b6fbc829ee760f0bcaca3f729f4cf6b2a583c192eff3123fd1ba4700664"
+  }
+}
