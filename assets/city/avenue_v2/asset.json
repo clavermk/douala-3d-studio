@@ -1,0 +1,32 @@
+{
+  "id": "avenue_v2",
+  "category": "city",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/city/avenue_v2/avenue_v2.glb",
+  "preview": "assets/city/avenue_v2/preview.png",
+  "source": "assets/city/avenue_v2/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    46.0,
+    85.5,
+    11.76
+  ],
+  "rig_type": "statique modulaire (pivot sol centre)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-23.0, -42.0, -0.51] max=[23.0, 43.5, 11.25] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "variante separee : ne remplace ni rue_pilote ni le staging PR #18",
+    "fenetres = dalles rapportees sur facades (pas d'interieurs)",
+    "enseigne SOCADEL en texte mesh extrude, drapeau camerounais en 3 bandes horizontales simplifiees sur le mat",
+    "vehicules et PNJ a placer a l'integration (reutiliser les lots livres)"
+  ],
+  "casting_source": "planches CITY-V2 validees par clavs le 2026-12-31 : avenue asphaltee 2 voies vers la mairie, tours a fenetres, boutiques, siege SOCADEL a enseigne lisible"
+}
