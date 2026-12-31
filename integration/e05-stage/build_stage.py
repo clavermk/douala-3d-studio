@@ -197,6 +197,24 @@ for key in ('S02_DISCOURS','S05_COUPURE'):
 # Save fully editable stage before previews. No real scene timings or animation baked.
 scene['episode']='Ekiee City E05 image staging';scene['timings']='PROVISIONAL, wait for narration + provided musical extracts';scene['celeste']='Leo PR17 real asset; no animation baked';scene.camera=cams['S02_DISCOURS'];lighting('dusk',False)
 scene.frame_start=1;scene.frame_end=240;scene.render.filepath='//previews/'
+# GLB importer may select an old animation Action; preserve it as a datablock but detach/mute all tracks.
+scene.frame_set(1);bpy.context.view_layer.update();all_objects=list(scene.objects);before={o.name:o.matrix_world.copy() for o in all_objects}
+def matrix_delta(a,b):return max(abs(a[r][c]-b[r][c]) for r in range(4) for c in range(4))
+for o in all_objects:
+ ad=o.animation_data
+ if not ad:continue
+ pose=o.matrix_basis.copy()
+ if ad.action:ad.action.use_fake_user=True;ad.action=None
+ for tr in ad.nla_tracks:
+  tr.mute=True
+  for strip in tr.strips:
+   if strip.action:strip.action.use_fake_user=True
+ o.matrix_basis=pose
+bpy.context.view_layer.update();after={o.name:o.matrix_world.copy() for o in all_objects};pose_error=max(matrix_delta(before[n],after[n]) for n in before);assert pose_error<1e-4
+scene.frame_set(240);bpy.context.view_layer.update();frame_drift=max(matrix_delta(after[o.name],o.matrix_world) for o in all_objects);assert frame_drift<1e-4
+scene.frame_set(1);bpy.context.view_layer.update();active=sum(bool(o.animation_data and (o.animation_data.action or any(not t.mute for t in o.animation_data.nla_tracks))) for o in all_objects);assert active==0
+qa['inactive_imported_actions']={'retained_datablocks':len(bpy.data.actions),'active_objects':active,'pose_restore_error':pose_error,'frame_1_to_240_drift':frame_drift}
+scene['animation_state']='All imported actions muted and detached; libraries retained. Terra owns new dance.'
 bpy.ops.file.pack_all();bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'Ekiee-E05-Stage.blend'))
 (ROOT/'stage-slots.json').write_text(json.dumps({'road_z':ROAD_Z,'stage_z':STAGE_Z,'cast':actor_rows,'cameras':list(cams),'cue_timing':'symbolic only','power_states':['day','dusk','blackout'],'crack_collision':False},indent=2))
 (ROOT/'qa.json').write_text(json.dumps(qa,indent=2));print('QA',json.dumps({'actors':len(actor_rows),'overlap_count':len(qa['overlaps']),'max_contact_error':max(v for _,v in qa['contacts']),'hero_projection':qa['camera_surfaces']}),flush=True)
