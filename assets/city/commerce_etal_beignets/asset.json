@@ -1,0 +1,28 @@
+{
+  "id": "commerce_etal_beignets",
+  "category": "city",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/city/commerce_etal_beignets/commerce_etal_beignets.glb",
+  "preview": "assets/city/commerce_etal_beignets/preview.png",
+  "source": "assets/city/commerce_etal_beignets/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    4.78,
+    2.91,
+    5.33
+  ],
+  "rig_type": "statique (pivot sol centre)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-2.39, -1.46, 0.0] max=[2.39, 1.44, 5.33] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "etal modulaire reutilisable dans le marche et le carrefour"
+  ]
+}
