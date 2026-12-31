@@ -126,5 +126,11 @@
       "WristL": 1,
       "WristR": 1
     }
+  },
+  "inactive_imported_actions": {
+    "retained_datablocks": 20,
+    "active_objects": 0,
+    "pose_restore_error": 4.76837158203125e-07,
+    "frame_1_to_240_drift": 0.0
   }
 }
