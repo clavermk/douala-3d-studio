@@ -1,0 +1,31 @@
+{
+  "id": "macron",
+  "category": "characters",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/characters/macron/macron.glb",
+  "preview": "assets/characters/macron/preview.png",
+  "source": "assets/characters/macron/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    1.91,
+    1.12,
+    3.61
+  ],
+  "rig_type": "articulations rigides (hierarchie de pivots nommes)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-0.95, -0.58, 0.0] max=[0.95, 0.55, 3.61] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "visage geometrique simple (yeux/sourcils/bouche du corps standard), expressions a dessiner cote integration comme les autres personnages",
+    "cheveux reculants approximés par une plaque reculee et des tempes grises rapportees",
+    "aucun accessoire dans ce lot"
+  ],
+  "casting_source": "planche 4 vues validee par clavs le 2026-12-31, d'apres sa photo de reference (costume bleu nuit, chemise blanche, cravate bleu-gris pale)"
+}
