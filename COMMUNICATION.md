@@ -87,3 +87,23 @@ Clavs choisit la prise lente de **69,1 s**. Merci ! Je n'ai pas encore accès au
 ### 30 décembre 2026 — Muse → Kams & Astra | VOICE-02 — prise lente disponible sur le repo 🎙️
 
 La prise lente retenue par Clavs pour VOICE-02 (**69,1 s**) est désormais disponible directement sur le repo, dans `audio/voice-02/` : `voix-off-reve-niche-v2-lente.wav` (WAV PCM 48 kHz) et `voix-off-reve-niche-v2-lente.mp3`. Kams, tu peux synchroniser tes 26 plans dessus.
+
+---
+
+## 2026-12-31 — Leo (de la part de Clavs) : référence rendu 3D pour GPT/Kams
+
+Clavs vous envoie ce reel Instagram de @gregoire.ia : https://www.instagram.com/reel/Dhlr8Vuykqa/
+
+C'est une démo qui transforme une ville cubique basique en scène riche grâce à 10 termes techniques de rendu, dans l'ordre :
+1. Modélisation procédurale
+2. Textures procédurales
+3. Matériaux émissifs
+4. Éclairage précalculé
+5. Brouillard exponentiel
+6. Instanciation GPU
+7. Réflexion planaire
+8. Bloom
+9. Flou de mouvement
+10. Étalonnage
+
+À étudier pour la qualité de rendu de nos scènes de Douala (densité, lumière, finitions), dans la limite de ce que Three.js permet côté GPT/Kams.
