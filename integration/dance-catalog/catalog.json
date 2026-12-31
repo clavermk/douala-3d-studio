@@ -1,0 +1,155 @@
+{
+  "version": "1.0",
+  "fps_scene": 30,
+  "dance_ids_are_stable": true,
+  "dances": [
+    {
+      "id": "D01",
+      "label": "Rebond et bras",
+      "variant": "FAST2",
+      "source_rig": "Huncho",
+      "fps": 30,
+      "frames": 28,
+      "action": "M1",
+      "contact": "Deux pieds plantés, flexion et bassin",
+      "usage": "Jalousait — départ de foule, plans moyens",
+      "status": "validé Clavs, retarget à contrôler",
+      "seconds": 0.933,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Huncho",
+      "loop_review": "short prototype, adjacent sequences must have cut or contact-aware transition"
+    },
+    {
+      "id": "D02",
+      "label": "Squat et transfert",
+      "variant": "V2",
+      "source_rig": "Huncho",
+      "fps": 30,
+      "frames": 32,
+      "action": "M2",
+      "contact": "Deux pieds plantés, posture largement écartée",
+      "usage": "Jalousait — accent bas, Huncho en vedette",
+      "status": "validé Clavs, cadence inchangée",
+      "seconds": 1.067,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Huncho",
+      "loop_review": "short prototype, adjacent sequences must have cut or contact-aware transition"
+    },
+    {
+      "id": "D03",
+      "label": "Épaules et bassin",
+      "variant": "FAST2",
+      "source_rig": "Huncho",
+      "fps": 30,
+      "frames": 48,
+      "action": "M3",
+      "contact": "Appuis ancrés, mouvement haut du corps",
+      "usage": "Groupe, réactions et alternance bras/épaules",
+      "status": "validé Clavs, retarget en test",
+      "seconds": 1.6,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Huncho",
+      "loop_review": "short prototype, adjacent sequences must have cut or contact-aware transition"
+    },
+    {
+      "id": "D04",
+      "label": "Pas latéral alterné",
+      "variant": "FAST2",
+      "source_rig": "Huncho",
+      "fps": 30,
+      "frames": 54,
+      "action": "M4",
+      "contact": "Levées alternées, nécessite place latérale",
+      "usage": "Foule — déplacement de groupe, plan large",
+      "status": "validé Clavs, retarget et trajectoire à contrôler",
+      "seconds": 1.8,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Huncho",
+      "loop_review": "short prototype, adjacent sequences must have cut or contact-aware transition"
+    },
+    {
+      "id": "D05",
+      "label": "Tap avant et accent",
+      "variant": "FAST2",
+      "source_rig": "Huncho",
+      "fps": 30,
+      "frames": 48,
+      "action": "M5",
+      "contact": "Taps avant, pied d’appui et pied levé",
+      "usage": "Déclencheur musical, gros plan des pieds, final",
+      "status": "validé Clavs, retarget à contrôler",
+      "seconds": 1.6,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Huncho",
+      "loop_review": "short prototype, adjacent sequences must have cut or contact-aware transition"
+    },
+    {
+      "id": "D06",
+      "label": "Pas croisés de Miracle",
+      "variant": "Corrigée 1",
+      "source_rig": "Miracle",
+      "fps": 24,
+      "frames": 143,
+      "action": "Miracle1",
+      "contact": "Pas croisés et rebond, inclinaisons",
+      "usage": "Deux œufs spaghetti — variation de groupe / réserve",
+      "status": "essai antérieur, option de réserve",
+      "seconds": 5.958,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Miracle",
+      "loop_review": "full segment, no seamless loop confirmed"
+    },
+    {
+      "id": "D07",
+      "label": "Swing latéral de Miracle",
+      "variant": "Corrigée 2",
+      "source_rig": "Miracle",
+      "fps": 24,
+      "frames": 152,
+      "action": "Miracle2",
+      "contact": "Balancement latéral, bras et transfert",
+      "usage": "Deux œufs spaghetti — mouvement prioritaire du final",
+      "status": "retenu lors de la comparaison précédente, retarget en test",
+      "seconds": 6.333,
+      "retarget_status": "rig_source_only; verify bind, IK, transitions before other actors",
+      "compatible_source": "Miracle",
+      "loop_review": "full segment, no seamless loop confirmed"
+    }
+  ],
+  "scene_suggestions": [
+    {
+      "scene": "QUARTIER_JALOUSAIT",
+      "ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "note": "Huncho en tête ; autres personnages après adaptation ; variantes déphasées."
+    },
+    {
+      "scene": "DISCOURS_HOMMAGE",
+      "ids": [],
+      "note": "Respect : aucun pas pendant hommage."
+    },
+    {
+      "scene": "COUPURE_GENERATEUR",
+      "ids": [
+        "D05"
+      ],
+      "note": "Premier tap des pieds, après reprise musique ; pas pendant coupure."
+    },
+    {
+      "scene": "DEUX_OEUFS_DANSE_FINALE",
+      "ids": [
+        "D07",
+        "D03",
+        "D04",
+        "D05",
+        "D02"
+      ],
+      "note": "D07 prioritaire, autres en alternance après retarget sur les protagonistes ; choix final sur temps forts audio et voix."
+    }
+  ],
+  "notes": "Metadata only. No private source IDs or media. Reusable dance IDs: record speed variants and per-rig QA, never copy absolute pivot transforms across rigs."
+}
