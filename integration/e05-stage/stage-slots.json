@@ -1,0 +1,368 @@
+{
+  "road_z": 0.16,
+  "stage_z": 0.68,
+  "cast": [
+    {
+      "slot": "MACRON",
+      "asset": "macron.glb",
+      "position": [
+        -1.35,
+        7.52,
+        0.68
+      ],
+      "height": 3.12,
+      "heading_deg": 0,
+      "bounds": [
+        [
+          -2.17347,
+          7.03385,
+          0.68
+        ],
+        [
+          -0.52653,
+          8.00615,
+          3.8
+        ]
+      ]
+    },
+    {
+      "slot": "HUNCHO",
+      "asset": "Huncho.glb",
+      "position": [
+        -3.55,
+        3.52,
+        0.16
+      ],
+      "height": 2.9,
+      "heading_deg": 180,
+      "bounds": [
+        [
+          -4.51198,
+          2.866,
+          0.16
+        ],
+        [
+          -2.58802,
+          4.174,
+          3.06
+        ]
+      ]
+    },
+    {
+      "slot": "CELESTE",
+      "asset": "celeste.glb",
+      "position": [
+        1.65,
+        7.58,
+        0.68
+      ],
+      "height": 3.12,
+      "heading_deg": 0,
+      "bounds": [
+        [
+          0.71037,
+          7.09385,
+          0.68
+        ],
+        [
+          2.58963,
+          8.06615,
+          3.8
+        ]
+      ]
+    },
+    {
+      "slot": "PAPATCHE",
+      "asset": "Papatche.glb",
+      "position": [
+        -3.9,
+        0.3,
+        0.16
+      ],
+      "height": 2.77,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          -4.71872,
+          -0.41816,
+          0.16
+        ],
+        [
+          -3.08128,
+          1.01816,
+          2.93
+        ]
+      ]
+    },
+    {
+      "slot": "MIRACLE",
+      "asset": "miracle.glb",
+      "position": [
+        -1.28,
+        0.3,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          -1.97287,
+          -0.10518,
+          0.16
+        ],
+        [
+          -0.58713,
+          0.70518,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "POKAM",
+      "asset": "pokam.glb",
+      "position": [
+        1.28,
+        0.3,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          0.39069,
+          -0.14088,
+          0.16
+        ],
+        [
+          2.16931,
+          0.74088,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_COM_1",
+      "asset": "pnj_commercant.glb",
+      "position": [
+        3.9,
+        0.3,
+        0.16
+      ],
+      "height": 2.77,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          2.97412,
+          -0.1721,
+          0.16
+        ],
+        [
+          4.82588,
+          0.7721,
+          2.93
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_ELEVE_1",
+      "asset": "pnj_eleve.glb",
+      "position": [
+        -3.9,
+        -3.3,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          -4.59611,
+          -3.76706,
+          0.16
+        ],
+        [
+          -3.20389,
+          -2.83294,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_TAXI_1",
+      "asset": "pnj_taximan.glb",
+      "position": [
+        -1.28,
+        -3.3,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          -2.00189,
+          -3.79994,
+          0.16
+        ],
+        [
+          -0.55811,
+          -2.80006,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_VENDEUSE_1",
+      "asset": "pnj_vendeuse_beignets.glb",
+      "position": [
+        1.28,
+        -3.3,
+        0.16
+      ],
+      "height": 2.77,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          0.25158,
+          -4.32842,
+          0.16
+        ],
+        [
+          2.30842,
+          -2.27158,
+          2.93
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_COM_2",
+      "asset": "pnj_commercant.glb",
+      "position": [
+        3.9,
+        -3.3,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          3.01423,
+          -3.75165,
+          0.16
+        ],
+        [
+          4.78577,
+          -2.84835,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_ELEVE_2",
+      "asset": "pnj_eleve.glb",
+      "position": [
+        -3.9,
+        -6.9,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          -4.59611,
+          -7.36706,
+          0.16
+        ],
+        [
+          -3.20389,
+          -6.43294,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_TAXI_2",
+      "asset": "pnj_taximan.glb",
+      "position": [
+        -1.28,
+        -6.9,
+        0.16
+      ],
+      "height": 2.77,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          -2.03458,
+          -7.42258,
+          0.16
+        ],
+        [
+          -0.52542,
+          -6.37742,
+          2.93
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_VENDEUSE_2",
+      "asset": "pnj_vendeuse_beignets.glb",
+      "position": [
+        1.28,
+        -6.9,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 177,
+      "bounds": [
+        [
+          0.29613,
+          -7.88387,
+          0.16
+        ],
+        [
+          2.26387,
+          -5.91613,
+          2.81
+        ]
+      ]
+    },
+    {
+      "slot": "PNJ_ELEVE_3",
+      "asset": "pnj_eleve.glb",
+      "position": [
+        3.9,
+        -6.9,
+        0.16
+      ],
+      "height": 2.65,
+      "heading_deg": 183,
+      "bounds": [
+        [
+          3.20389,
+          -7.36706,
+          0.16
+        ],
+        [
+          4.59611,
+          -6.43294,
+          2.81
+        ]
+      ]
+    }
+  ],
+  "cameras": [
+    "S01_ESTABLISH",
+    "S02_DISCOURS",
+    "S03_HUNCHO",
+    "S04_GENERATEUR",
+    "S05_COUPURE",
+    "S06_PIEDS",
+    "S07_DANSE_FOULE",
+    "S08_FINALE"
+  ],
+  "cue_timing": "symbolic only",
+  "power_states": [
+    "day",
+    "dusk",
+    "blackout"
+  ],
+  "crack_collision": false
+}

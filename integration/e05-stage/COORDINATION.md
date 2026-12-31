@@ -1,0 +1,5 @@
+# E05 — handoff découplé
+
+Préparer les plans avant le master, ne pas refaire l'épisode Maa Bio. Tous les créneaux sont symboliques pour conserver l'autonomie de Terra, coordinateur et responsable des cinq mouvements, sur les mouvements et le texte. Les rig roots sont isolés dans les collections CAST/CROWD, les états électriques et les fissures dans LIGHT/FX. Aucun média audio dans la branche. Éviter les worktrees de production partagés : ajouter seulement des fichiers dans son dossier de lot ; Kams intègre après revue. 
+
+Points à valider avant lancement : expressions de Céleste et look Macron, choix narratif final, 5 mouvements avec appuis et transitions, véritable timing voix/morceaux, couverture caméra, rendu de test court sans musique. Le déplacement des pieds se vérifie dans les espaces locaux des acteurs, puis sur la surface réelle du décor. La foule peut réutiliser des mouvements avec déphasages et légère variation d'amplitude ; les pieds plantés ne doivent pas glisser. Réserves : blocs de personnages au repos uniquement, géométrie du modèle de Macron similaire à Zemo, aucune danse définitive, éclairage de revue.
