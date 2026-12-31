@@ -6,7 +6,7 @@
 - Rue pilote, extension de façades côté sud pour les contrechamps et mairie de Leo, commit `dba7817d0b9f6da78207a3827862ec396d86e5e8` (PR #14) ; chaussée dessus Z=0,16, trottoirs Z=0,18. Pas de modification des modèles sources.
 - Dôme ciel jour (PR #13), masqué au crépuscule ; lumière électrique de la scène indépendante du soleil. Plateau, pupitre, micro, écran, haut-parleurs, groupe électrogène et téléphone sont des accessoires originaux editables.
 - 15 emplacements indépendants : Macron importé depuis PR #16, Huncho, Pokam, Papatchè, Miracle, PNJ. Céleste est le GLB livré par Leo dans PR #17 (`5f2ebcbf…`), importé sur le plateau à la place du mannequin. Macron actuel garde la géométrie du précédent lot ; planche plus distincte proposée séparément, décision artistique encore ouverte.
-- Corps rigs/pivots intacts ; aucun mouvement Terra écrasé. Les acteurs importés sont sous des racines nommées, pieds recalés sur la surface. Les fissures sont des overlays visuels (`05_FX_NON_COLLISION`), pas des collisions ni des déformations de pavers.
+- Corps rigs/pivots intacts ; les anciennes Actions importées sont conservées mais toutes inactives, aucun mouvement Terra écrasé. Les acteurs importés sont sous des racines nommées, pieds recalés sur la surface. Les fissures sont des overlays visuels (`05_FX_NON_COLLISION`), pas des collisions ni des déformations de pavers.
 
 ## Plan de montage symbolique
 | Camera | Intention | État |
