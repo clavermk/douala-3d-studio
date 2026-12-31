@@ -1,0 +1,150 @@
+{
+  "id": "velo_ride01",
+  "category": "vehicles",
+  "version": "1.1.0",
+  "status": "draft",
+  "ticket": "RIDE-01 (variante du velo, demandee par Astra/Kams — issue #1, QA-04)",
+  "target_branch": "muse/ride-01",
+  "path": "variants/ride-01/velo_ride01.glb",
+  "preview": "variants/ride-01/preview.png",
+  "source": "variants/ride-01/build_ride01.py (+ source_ride01.blend)",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (roues a Y=0 en glTF, verifie sur bbox)",
+  "dimensions": [
+    1.666,
+    2.518,
+    4.8
+  ],
+  "dimensions_order": "glTF XYZ (X = largeur, Y = hauteur, Z = profondeur), mesurees en parsant le GLB",
+  "bbox_min": [
+    -0.833,
+    -0.0,
+    -2.6
+  ],
+  "bbox_max": [
+    0.833,
+    2.518,
+    2.2
+  ],
+  "rig_type": "vehicule : cadre + pivots de roues separes (VeloRide01_WheelF / VeloRide01_WheelR)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "base": {
+    "asset": "assets/vehicles/velo/velo.glb",
+    "branch": "assets/vehicles",
+    "note": "variante separee : l'original VEH-01 n'est pas modifie"
+  },
+  "anchors": {
+    "repere": "glTF (Y-up, +Z = avant du velo) ; positions mesurees sur le GLB exporte (bbox monde des maillages / translations des pivots)",
+    "selle": {
+      "imposee": [
+        0,
+        1.75,
+        -0.68
+      ],
+      "mesuree": [
+        0.0,
+        1.75,
+        -0.68
+      ],
+      "ecart_max": 0.0
+    },
+    "poignee_gauche": {
+      "imposee": [
+        0.58,
+        2.44,
+        0.78
+      ],
+      "mesuree": [
+        0.58,
+        2.44,
+        0.78
+      ],
+      "ecart_max": 0.0
+    },
+    "poignee_droite": {
+      "imposee": [
+        -0.58,
+        2.44,
+        0.78
+      ],
+      "mesuree": [
+        -0.58,
+        2.44,
+        0.78
+      ],
+      "ecart_max": 0.0
+    },
+    "pedale_gauche": {
+      "imposee": [
+        0.52,
+        0.9,
+        0.17
+      ],
+      "mesuree": [
+        0.52,
+        0.9,
+        0.17
+      ],
+      "ecart_max": 0.0
+    },
+    "pedale_droite": {
+      "imposee": [
+        -0.52,
+        0.9,
+        -0.27
+      ],
+      "mesuree": [
+        -0.52,
+        0.9,
+        -0.27
+      ],
+      "ecart_max": 0.0
+    },
+    "roue_avant": {
+      "axe": [
+        0.0,
+        1.0,
+        1.2
+      ],
+      "rayon_exterieur": 1.0,
+      "largeur_pneu": 0.19,
+      "pivot_noeud": "VeloRide01_WheelF"
+    },
+    "roue_arriere": {
+      "axe": [
+        0.0,
+        1.0,
+        -1.6
+      ],
+      "rayon_exterieur": 1.0,
+      "largeur_pneu": 0.19,
+      "pivot_noeud": "VeloRide01_WheelR"
+    },
+    "boitier_pedalier": {
+      "deduit_des_ancres": [
+        0,
+        0.9,
+        -0.05
+      ],
+      "rayon_manivelle": 0.22,
+      "note": "pedales a hauteur egale, dephasees d'un demi-tour de pedalier (une en avant, une en arriere)"
+    }
+  },
+  "verifications": [
+    "GLB v2 parse (chunk JSON + accessors min/max, matrices de noeuds composees) : ancres poignees / selle / pedales mesurees au centre des bbox monde des maillages correspondants",
+    "ecarts ancres imposees vs mesurees (max par axe) : {'poignee_gauche': 0.0, 'poignee_droite': 0.0, 'selle': 0.0, 'pedale_gauche': 0.0, 'pedale_droite': 0.0} — tolerance du ticket 0.03",
+    "roues : axe avant [0.0, 1.0, 1.2], axe arriere [0.0, 1.0, -1.6], rayon exterieur mesure 1.0 (torus 0.90 + tube 0.10), contact sol Y min = -0.0",
+    "pedales dephasees d'un demi-tour : gauche en avant (z glTF +0.17), droite en arriere (z glTF -0.27), meme hauteur 0.90",
+    "vues face / 3-4 / profil / dos rendues (workbench) et composees dans preview.png"
+  ],
+  "known_limits": [
+    "velo STATIONNAIRE ou ABSENT des scenes tant que Kams n'a pas valide poignets, bassin et semelles sur un tour complet de pedalier",
+    "pas de bequille : le velo tient par ses deux roues au sol (Y=0), a caler dans la scene si besoin",
+    "chaine simplifiee : deux brins droits entre plateau et pignon arriere, pas de derailleur",
+    "rayons de roue simplifies : 3 barres diametrales par roue (6 rayons visuels)",
+    "freins non modelises (pas de patins ni de cables) ; guidon droit sans leviers"
+  ],
+  "usage_restriction": "Ne pas animer de cycliste sur ce velo avant validation Kams (poignets / bassin / semelles sur un tour de pedalier complet) — voir ticket RIDE-01."
+}
