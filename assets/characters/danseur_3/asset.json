@@ -1,0 +1,31 @@
+{
+  "id": "danseur_3",
+  "category": "characters",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/characters/danseur_3/danseur_3.glb",
+  "preview": "assets/characters/danseur_3/preview.png",
+  "source": "assets/characters/danseur_3/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    2.14,
+    1.11,
+    3.37
+  ],
+  "rig_type": "articulations rigides (hierarchie de pivots nommes)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-1.07, -0.55, -0.0] max=[1.07, 0.55, 3.37] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "torse nu = blocs couleur peau du corps standard, pas de modelisation musculaire",
+    "chaine rigide attachee au pivot Spine",
+    "aucune animation dans ce lot (choregraphie : Terra)"
+  ],
+  "casting_source": "planche DANSEURS-01 validee par clavs le 2026-12-31 : trapu, peau plus claire, bandana noir, chaine doree medaillon, pantalon vert fonce large, baskets rouges"
+}
