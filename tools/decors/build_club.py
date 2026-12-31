@@ -170,9 +170,9 @@ def beam(name, loc, target, color, r_top=0.10, r_bot=1.15, h=None):
     o.rotation_euler = (_V(target) - _V(loc)).to_track_quat('-Y', 'Z').to_euler()
     bm = bpy.data.materials.new(name + "_m"); bm.use_nodes = True
     nt = bm.node_tree; nt.nodes.clear()
-    em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (*color, 1); em.inputs[1].default_value = 0.55
+    em = nt.nodes.new('ShaderNodeEmission'); em.inputs[0].default_value = (*color, 1); em.inputs[1].default_value = 0.30
     tp = nt.nodes.new('ShaderNodeBsdfTransparent')
-    mx = nt.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value = 0.82
+    mx = nt.nodes.new('ShaderNodeMixShader'); mx.inputs[0].default_value = 0.93
     out = nt.nodes.new('ShaderNodeOutputMaterial')
     nt.links.new(tp.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2]); nt.links.new(mx.outputs[0], out.inputs[0])
     bm.blend_method = 'BLEND'
