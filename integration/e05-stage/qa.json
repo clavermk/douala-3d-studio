@@ -1,0 +1,130 @@
+{
+  "contacts": [
+    [
+      "MACRON",
+      0.0
+    ],
+    [
+      "HUNCHO",
+      0.0
+    ],
+    [
+      "CELESTE",
+      0.0
+    ],
+    [
+      "PAPATCHE",
+      0.0
+    ],
+    [
+      "MIRACLE",
+      0.0
+    ],
+    [
+      "POKAM",
+      0.0
+    ],
+    [
+      "PNJ_COM_1",
+      0.0
+    ],
+    [
+      "PNJ_ELEVE_1",
+      0.0
+    ],
+    [
+      "PNJ_TAXI_1",
+      0.0
+    ],
+    [
+      "PNJ_VENDEUSE_1",
+      0.0
+    ],
+    [
+      "PNJ_COM_2",
+      0.0
+    ],
+    [
+      "PNJ_ELEVE_2",
+      0.0
+    ],
+    [
+      "PNJ_TAXI_2",
+      0.0
+    ],
+    [
+      "PNJ_VENDEUSE_2",
+      0.0
+    ],
+    [
+      "PNJ_ELEVE_3",
+      0.0
+    ]
+  ],
+  "overlaps": [],
+  "camera_surfaces": [
+    [
+      "S02_DISCOURS",
+      "MACRON",
+      0.2054,
+      0.6082
+    ],
+    [
+      "S02_DISCOURS",
+      "CELESTE",
+      0.8324,
+      0.6087
+    ],
+    [
+      "S05_COUPURE",
+      "MACRON",
+      0.2054,
+      0.6082
+    ],
+    [
+      "S05_COUPURE",
+      "CELESTE",
+      0.8324,
+      0.6087
+    ]
+  ],
+  "asset_count": 12,
+  "rig_pivots": {
+    "MACRON": {
+      "Pelvis": 35,
+      "Spine": 28,
+      "Neck": 18,
+      "Head": 18,
+      "HipL": 3,
+      "HipR": 3,
+      "KneeL": 2,
+      "KneeR": 2,
+      "AnkleL": 1,
+      "AnkleR": 1,
+      "ShoulderL": 3,
+      "ShoulderR": 3,
+      "ElbowL": 2,
+      "ElbowR": 2,
+      "WristL": 1,
+      "WristR": 1
+    },
+    "CELESTE": {
+      "Pelvis": 34,
+      "Spine": 27,
+      "Neck": 15,
+      "Head": 15,
+      "HipL": 3,
+      "HipR": 3,
+      "KneeL": 2,
+      "KneeR": 2,
+      "AnkleL": 1,
+      "AnkleR": 1,
+      "ShoulderL": 3,
+      "ShoulderR": 3,
+      "ElbowL": 2,
+      "ElbowR": 2,
+      "WristL": 1,
+      "WristR": 1
+    }
+  }
+}
