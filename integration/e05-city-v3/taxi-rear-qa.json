@@ -1,0 +1,98 @@
+{
+  "taxis": [
+    {
+      "taxi": "TAXI_V2_1",
+      "side_panels_hidden": [
+        "Taxi01_plaque_left",
+        "Taxi01_plaque_right",
+        "Taxi01_proverbe_left_0",
+        "Taxi01_proverbe_left_1",
+        "Taxi01_proverbe_right_0",
+        "Taxi01_proverbe_right_1"
+      ],
+      "rear_plate_world_width": 1.11,
+      "rear_plate_world_height": 0.33636,
+      "rear_clearance": 0.018,
+      "rear_parent": "Taxi01"
+    },
+    {
+      "taxi": "TAXI_V2_2",
+      "side_panels_hidden": [
+        "Taxi02_plaque_left",
+        "Taxi02_plaque_right",
+        "Taxi02_proverbe_left_0",
+        "Taxi02_proverbe_left_1",
+        "Taxi02_proverbe_right_0",
+        "Taxi02_proverbe_right_1"
+      ],
+      "rear_plate_world_width": 1.11,
+      "rear_plate_world_height": 0.33636,
+      "rear_clearance": 0.018,
+      "rear_parent": "Taxi02"
+    },
+    {
+      "taxi": "TAXI_V2_3",
+      "side_panels_hidden": [
+        "Taxi03_plaque_left",
+        "Taxi03_plaque_right",
+        "Taxi03_proverbe_left_0",
+        "Taxi03_proverbe_left_1",
+        "Taxi03_proverbe_right_0",
+        "Taxi03_proverbe_right_1"
+      ],
+      "rear_plate_world_width": 1.11,
+      "rear_plate_world_height": 0.33636,
+      "rear_clearance": 0.01801,
+      "rear_parent": "Taxi03"
+    }
+  ],
+  "camera": [
+    {
+      "frame": 1,
+      "lens": 27.0,
+      "bbox_uv": [
+        0.08983445167541504,
+        0.7987205386161804,
+        0.34899139404296875,
+        0.5907731652259827
+      ],
+      "ray_to_plate": "Taxi03_panneau_arriere"
+    },
+    {
+      "frame": 18,
+      "lens": 25.5,
+      "bbox_uv": [
+        0.1466880738735199,
+        0.5738058090209961,
+        0.3634940981864929,
+        0.4534330368041992
+      ],
+      "ray_to_plate": "Taxi03_panneau_arriere"
+    },
+    {
+      "frame": 36,
+      "lens": 24.0,
+      "bbox_uv": [
+        0.09537721425294876,
+        0.9119498133659363,
+        0.43220826983451843,
+        0.5679348111152649
+      ],
+      "ray_to_plate": "Taxi03_panneau_arriere"
+    },
+    {
+      "frame": 48,
+      "lens": 24.0,
+      "bbox_uv": [
+        0.09537721425294876,
+        0.9119498133659363,
+        0.43220826983451843,
+        0.5679348111152649
+      ],
+      "ray_to_plate": "Taxi03_panneau_arriere"
+    }
+  ],
+  "duration_frames": 48,
+  "fps": 30,
+  "no_original_change": true
+}
