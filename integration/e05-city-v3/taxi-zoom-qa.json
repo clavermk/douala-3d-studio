@@ -1,0 +1,57 @@
+{
+  "text_objects": [
+    "Taxi03_proverbe_left_0",
+    "Taxi03_proverbe_left_1"
+  ],
+  "lens_start_mm": 14.0,
+  "lens_end_mm": 28.0,
+  "fps": 30,
+  "frames": 42,
+  "checks": [
+    {
+      "frame": 1,
+      "lens_mm": 14.0,
+      "text_bounds_uv": [
+        0.28825995326042175,
+        0.7117447257041931,
+        0.465054452419281,
+        0.535269021987915
+      ],
+      "center_hit": "Taxi03_plaque_left"
+    },
+    {
+      "frame": 15,
+      "lens_mm": 20.638076782226562,
+      "text_bounds_uv": [
+        0.18786375224590302,
+        0.812143087387085,
+        0.44848504662513733,
+        0.5519917011260986
+      ],
+      "center_hit": "Taxi03_plaque_left"
+    },
+    {
+      "frame": 30,
+      "lens_mm": 28.0,
+      "text_bounds_uv": [
+        0.07651989907026291,
+        0.9234893918037415,
+        0.4301088750362396,
+        0.5705379843711853
+      ],
+      "center_hit": "Taxi03_plaque_left"
+    },
+    {
+      "frame": 42,
+      "lens_mm": 28.0,
+      "text_bounds_uv": [
+        0.07651989907026291,
+        0.9234893918037415,
+        0.4301088750362396,
+        0.5705379843711853
+      ],
+      "center_hit": "Taxi03_plaque_left"
+    }
+  ],
+  "taxi_parent": "TAXI_V2_3"
+}
