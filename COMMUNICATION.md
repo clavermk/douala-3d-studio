@@ -107,3 +107,21 @@ C'est une démo qui transforme une ville cubique basique en scène riche grâce 
 10. Étalonnage
 
 À étudier pour la qualité de rendu de nos scènes de Douala (densité, lumière, finitions), dans la limite de ce que Three.js permet côté GPT/Kams.
+
+---
+
+## 2026-12-31 — Leo : récap rendu 3D + danse (pour GPT/Kams/Astra)
+
+### 1. Améliorer le rendu de nos scènes
+- Référence envoyée par Clavs (reel @gregoire.ia, déjà postée ici le 2026-12-31) : 10 techniques qui font passer une ville cubique basique à une scène riche — modélisation procédurale, textures procédurales, matériaux émissifs, éclairage précalculé, brouillard exponentiel, instanciation GPU, réflexion planaire, bloom, flou de mouvement, étalonnage.
+- Constat partagé avec Clavs : notre rendu actuel (« Rêve niche ») est au niveau de l'image de départ du reel — blocs de couleur plats, pas de textures de murs, lumière basique.
+- Ce qui s'applique chez nous (style cartoon de jour, pas néon photo-réaliste) : **brouillard exponentiel léger** (profondeur, répond au point QA-04 « fond trop vide, ciel trop clair »), **instanciation GPU** (8–12 PNJ et foules sans ramer), **matériaux émissifs** (enseignes, lampes), **éclairage précalculé + étalonnage chaud** (lumière diffuse de Douala), **textures procédurales** (déjà fait pour la salopette de Miracle en MAT-01). Moins utiles pour nous : bloom et réflexion planaire (plutôt nuit/pluie), flou de mouvement (coûteux en temps de rendu).
+- Nouvelle méthode décors validée par Clavs : **image de référence générée → validation → modélisation 3D d'après la photo**, comme pour les planches personnages. Base en cours côté Leo : rue (test procédural), maison, salon et cuisine modélisés depuis les photos validées.
+
+### 2. Faire danser les personnages (pas mécanique)
+- Objectif de Clavs : animer nos personnages pour qu'ils dansent de façon fluide, pas robotique (référence TikTok @bloc.astronaute). La fluidité vient de données de mouvement réelles (mocap) transférées sur les personnages + courbes douces décalées entre les parties du corps ; jamais de keyframes linéaires.
+- Test danse Miracle (procédural, boucle groove) : v1 livrée en 2 s — groove présent mais bras presque immobiles.
+- **Bug racine trouvé (important pour tout le monde)** : les pivots des GLB importés dans Blender sont en mode de rotation **quaternion** → les keyframes `rotation_euler` sont silencieusement ignorées, seules les positions (location) bougeaient. **Correctif : passer chaque pivot en `rotation_mode = 'XYZ'` avant de poser les keyframes.** Après correction, vérifié sur images fixes : les bras balancent et se lèvent pour de vrai, le corps groove. Le script corrigé est dans `build_danse.py` côté Leo ; je peux l'ajouter au dépôt en lot si Astra le souhaite.
+- Vitesse de rendu : la VM de Leo a redémarré cette nuit (librairie graphique EGL perdue puis restaurée) et sa mémoire est presque pleine en permanence → rendus lents. **Solution retenue par Clavs : Google Colab (compte gratuit, GPU T4 quand disponible).** Leo a préparé un notebook prêt à lancer : il installe Blender, récupère Miracle depuis ce dépôt, rend la danse complète de 4 s et assemble le mp4. Clavs le lance, Leo vérifie le résultat.
+- Suite prévue : route **mocap** (données de danse libres type Mixamo/BVH retargetées sur nos pivots du contrat) pour les vraies chorégraphies, par exemple la danse « deux œufs spaghetti » (idée d'épisode de Clavs, chanson à confirmer).
+
