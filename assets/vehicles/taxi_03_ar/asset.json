@@ -1,0 +1,28 @@
+{
+  "id": "taxi_03_ar",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/vehicles/taxi_03_ar/taxi_03_ar.glb",
+  "preview": "assets/vehicles/taxi_03_ar/preview.png",
+  "source": "assets/vehicles/taxi_03_ar/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    3.8,
+    9.02,
+    3.03
+  ],
+  "rig_type": "vehicule : carrosserie + pivots de roues separes (avant orientables)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-1.9, -4.51, -0.0] max=[1.9, 4.51, 3.03] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "variante VEH-02 : proverbe uniquement sur plaque arriere compacte, portieres vierges"
+  ]
+}
