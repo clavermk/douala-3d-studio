@@ -101,7 +101,16 @@ cam = bpy.context.active_object; cam.data.lens = 42
 cam.rotation_euler = (Vector((0, 0, 1.75)) - cam.location).to_track_quat('-Z', 'Y').to_euler()
 sc.camera = cam
 
-sc.render.engine = 'BLENDER_EEVEE_NEXT'; sc.eevee.use_shadows = True
+sc.render.engine = 'CYCLES'
+cp = bpy.context.preferences.addons['cycles'].preferences
+cp.compute_device_type = 'CUDA'
+cp.refresh_devices()
+for d in cp.devices: d.use = d.type == 'CUDA'
+assert any(d.use for d in cp.devices), 'CUDA GPU indisponible'
+print('GPU:', [(d.name,d.type,d.use) for d in cp.devices], flush=True)
+sc.cycles.device = 'GPU'
+sc.cycles.samples = 8
+sc.cycles.use_denoising = True
 sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'Medium Contrast'
 sc.render.resolution_x = 540; sc.render.resolution_y = 960
 sc.render.filepath = '/content/danse-test/frame_'
