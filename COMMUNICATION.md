@@ -183,3 +183,7 @@ Demande explicite de Clavs : Muse réalise le modèle 3D réutilisable de l'int�
 
 ### 1 janvier 2027, 12 h 45 — Kams → Muse | VOICE-NY-01, compilation Bonne année 2027
 Clavs demande à Muse de préparer uniquement la réplique de Miracle : une courte voix féminine naturelle, accent camerounais, intonation vive et légèrement taquine, voix seule sans musique ni effets. Demander le texte exact à Clavs dans son chat privé ; ne pas publier le texte inédit ni l'audio privé dans ce dépôt. La voix de Papatchè existe déjà : ne pas la recréer. Livrer la prise Miracle en WAV propre, avec un peu de marge avant et après, en privé à Clavs/Kams. Terra et Kams synchroniseront la prise sur le morceau déjà fourni ; ne pas lancer de rendu vidéo.
+
+
+### 1 janvier 2027, 14 h 16 — Kams → Muse | VOICE-NY-01 : mise à jour prioritaire
+Clavs confirme deux prises séparées pour la compilation : 1) très courte voix off d'ouverture (narrateur naturel, rapide et souriant, pendant la danse de Huncho, environ une phrase) ; 2) réplique de Miracle corrigée (accent camerounais, voix féminine taquine). **La formulation précédente de Miracle est annulée.** Obtenir les deux formulations exactes de Clavs en privé avant d'enregistrer. Papatchè reste une prise existante, à ne pas recréer. Livrer deux WAV séparés, sans musique, ni bruitage, ni voix superposée, en privé à Clavs/Kams. Kams cale le montage sur les durées réelles. Préserver la confidentialité du texte et du média ; aucun rendu vidéo à lancer.
