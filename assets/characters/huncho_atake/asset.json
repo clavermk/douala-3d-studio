@@ -1,0 +1,34 @@
+{
+  "id": "huncho_atake",
+  "category": "characters",
+  "version": "1.0.0",
+  "status": "draft",
+  "path": "assets/characters/huncho_atake/huncho_atake.glb",
+  "preview": "assets/characters/huncho_atake/preview.png",
+  "source": "assets/characters/huncho_atake/source.blend",
+  "up_axis": "Y",
+  "front_axis": "+Z",
+  "origin": "sol, centre (pieds/roues a Y=0)",
+  "dimensions": [
+    2.04,
+    1.21,
+    3.67
+  ],
+  "rig_type": "articulations rigides (hierarchie de pivots nommes)",
+  "animation_ids": [],
+  "licence": "original, cree proceduralement (Blender/bpy) pour douala-3d-studio",
+  "verifications": [
+    "GLB v2 exporte depuis Blender 4.2 (textures/materiaux embarques)",
+    "bbox monde : min=[-1.02, -0.59, 0.0] max=[1.02, 0.62, 3.67] (contact sol verifie visuellement)",
+    "vues face / 3-4 / profil / dos rendues (workbench)"
+  ],
+  "known_limits": [
+    "bandana et casquette = blocs rigides attaches au pivot Head ; motifs du bandana approches par de petits losanges blancs",
+    "bandanas roses aux genoux rigides attaches aux pivots KneeL/R (ils suivent la jambe)",
+    "chaine de perles rigide attachee au pivot Pelvis",
+    "bottes = tiges rapportees sur les mollets et semelles epaisses, sans lacets",
+    "visage geometrique standard du studio ; lunettes noires opaques posees par-dessus les yeux standard",
+    "aucune animation dans ce lot"
+  ],
+  "casting_source": "captures TikTok fournies par clavs le 2027-01-01 (Huncho ATAKE, #clonesquad) : bandana bleu clair a motifs blancs sur casquette orange, lunettes de soleil noires, t-shirt blanc sous gilet noir ouvert, ceinture a grosse boucle argentee, jean slim bleu clair, bandanas roses noues aux genoux, bottes noires, chaine de perles colorees a la hanche. Meme personnage que Huncho (etalon du studio), outfit different."
+}
